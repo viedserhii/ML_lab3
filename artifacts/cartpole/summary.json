@@ -1,0 +1,114 @@
+[
+  {
+    "variant": "double",
+    "seed": 0,
+    "target_update_every": 1000,
+    "final_greedy": 106.66666666666667,
+    "mean_greedy_last3": 123.33333333333333,
+    "final_q_gap": -34.38966978654403
+  },
+  {
+    "variant": "double",
+    "seed": 1,
+    "target_update_every": 1000,
+    "final_greedy": 102.33333333333333,
+    "mean_greedy_last3": 117.44444444444444,
+    "final_q_gap": -32.51330004645244
+  },
+  {
+    "variant": "double",
+    "seed": 2,
+    "target_update_every": 1000,
+    "final_greedy": 108.0,
+    "mean_greedy_last3": 131.11111111111111,
+    "final_q_gap": -33.06574599312735
+  },
+  {
+    "variant": "dqn",
+    "seed": 0,
+    "target_update_every": 1,
+    "final_greedy": 15.333333333333334,
+    "mean_greedy_last3": 12.0,
+    "final_q_gap": 50850.645222248626
+  },
+  {
+    "variant": "dqn",
+    "seed": 0,
+    "target_update_every": 1000,
+    "final_greedy": 119.33333333333333,
+    "mean_greedy_last3": 92.0,
+    "final_q_gap": -35.62047668503654
+  },
+  {
+    "variant": "dqn",
+    "seed": 0,
+    "target_update_every": 5000,
+    "final_greedy": 9.666666666666666,
+    "mean_greedy_last3": 9.444444444444445,
+    "final_q_gap": -7.287324279579454
+  },
+  {
+    "variant": "dqn",
+    "seed": 1,
+    "target_update_every": 1000,
+    "final_greedy": 111.0,
+    "mean_greedy_last3": 103.88888888888887,
+    "final_q_gap": -36.38384624476613
+  },
+  {
+    "variant": "dqn",
+    "seed": 2,
+    "target_update_every": 1000,
+    "final_greedy": 94.0,
+    "mean_greedy_last3": 95.66666666666667,
+    "final_q_gap": -26.48011750569622
+  },
+  {
+    "variant": "dueling_double",
+    "seed": 0,
+    "target_update_every": 1000,
+    "final_greedy": 73.0,
+    "mean_greedy_last3": 78.66666666666667,
+    "final_q_gap": -22.572490435125722
+  },
+  {
+    "variant": "dueling_double",
+    "seed": 1,
+    "target_update_every": 1000,
+    "final_greedy": 112.33333333333333,
+    "mean_greedy_last3": 182.88888888888889,
+    "final_q_gap": -34.407355162035685
+  },
+  {
+    "variant": "dueling_double",
+    "seed": 2,
+    "target_update_every": 1000,
+    "final_greedy": 167.33333333333334,
+    "mean_greedy_last3": 230.6666666666667,
+    "final_q_gap": -45.19024118001713
+  },
+  {
+    "variant": "dueling",
+    "seed": 0,
+    "target_update_every": 1000,
+    "final_greedy": 112.66666666666667,
+    "mean_greedy_last3": 117.8888888888889,
+    "final_q_gap": -29.432755586375457
+  },
+  {
+    "variant": "dueling",
+    "seed": 1,
+    "target_update_every": 1000,
+    "final_greedy": 101.0,
+    "mean_greedy_last3": 230.88888888888889,
+    "final_q_gap": -32.19509658913687
+  },
+  {
+    "variant": "dueling",
+    "seed": 2,
+    "target_update_every": 1000,
+    "final_greedy": 438.6666666666667,
+    "mean_greedy_last3": 367.5555555555556,
+    "final_q_gap": -52.243797735850414
+  }
+]

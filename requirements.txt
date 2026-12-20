@@ -1,0 +1,11 @@
+!pip install -q "gymnasium>=1.0"
+!pip install ale-py
+!pip install autorom[accept-rom-license]
+!pip install opencv-python-headless
+!pip install matplotlib
+!pip install imageio
+!pip install imageio-ffmpeg
+!pip install tensorboard
+!pip install tqdm
+!pip install numpy0
+!pip install torch
